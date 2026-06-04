@@ -1,10 +1,6 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a5c,100:4a90d9&height=200&section=header&text=Shravani%20Shinde&fontSize=42&fontColor=ffffff&fontAlignY=60&animation=fadeIn" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a5c,100:4a90d9&height=140&section=header&text=Shravani%20Shinde&fontSize=42&fontColor=ffffff&fontAlignY=70&animation=fadeIn" width="100%"/>
 </div>
-
-
 ### 👩‍💻 Hi, I'm Shravani Shinde!
 
 **Computer Science Engineering Student @ MIT-WPU, Pune**  
