@@ -1,8 +1,7 @@
 <div align="center">
 <h1><b> SHRAVANI SHINDE </b></h1>
-<h3>👩‍💻 Hi, I'm Shravani Shinde!</h3>
 </div>
-
+<h3>👩‍💻 Hi, I'm Shravani Shinde!</h3>
 **Computer Science Engineering Student @ MIT-WPU, Pune**  
 🎓 B.Tech CSE — Graduating 2026
 
@@ -90,17 +89,6 @@ ML regression model trained on **10,000+ records** with feature engineering and 
 
 ☁️ **Cloud Computing Intern** — KasNet Technologies, Pune *(Jul–Aug 2023)*  
 &nbsp;&nbsp;&nbsp;&nbsp;→ Provisioned AWS infrastructure (EC2, S3, IAM), implemented CloudWatch monitoring
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Shravani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shravani020&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shravani020&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
