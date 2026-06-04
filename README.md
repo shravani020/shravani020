@@ -2,7 +2,7 @@
 <h1><b> SHRAVANI SHINDE </b></h1>
 </div>
 <h3>👩‍💻 Hi, I'm Shravani Shinde!</h3>
-**Computer Science Engineering Student @ MIT-WPU, Pune**  
+<h4>Computer Science Engineering Student at MIT-WPU, Pune</h4>
 🎓 B.Tech CSE — Graduating 2026
 
 - 💻 Passionate about **Full Stack Development**, **AI/ML**, and **Cloud**
