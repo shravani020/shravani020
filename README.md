@@ -1,10 +1,6 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a5c,100:4a90d9&height=120&section=header&text=Shravani%20Shinde&fontSize=42&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a5c,100:4a90d9&height=160&section=header&text=Shravani%20Shinde&fontSize=42&fontColor=ffffff&fontAlignY=75&animation=fadeIn" width="100%"/>
 </div>
-
-<img align="right" alt="Coding" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 ### Hi, I'm Shravani Shinde!
 
@@ -121,9 +117,8 @@ ML regression model trained on **10,000+ records** with feature engineering and 
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shravanishinde2)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shravani020)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shindeshravani02012004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-...)](https://linkedin.com/in/shravanishinde2)
+[![Email](https://img.shields.io/badge/Email-...)](mailto:shindeshravani02012004@gmail.com)
 
 ---
 
