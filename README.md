@@ -1,11 +1,14 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a5c,100:4a90d9&height=160&section=header&text=Shravani%20Shinde&fontSize=42&fontColor=ffffff&fontAlignY=75&animation=fadeIn" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a5c,100:4a90d9&height=200&section=header&text=Shravani%20Shinde&fontSize=42&fontColor=ffffff&fontAlignY=60&animation=fadeIn" width="100%"/>
+
 </div>
 
-### Hi, I'm Shravani Shinde!
+
+### 👩‍💻 Hi, I'm Shravani Shinde!
 
 **Computer Science Engineering Student @ MIT-WPU, Pune**  
-🎓 B.Tech CSE — Graduating 2026
+🎓 B.Tech CSE — Graduating 2026 | CGPA: 7.95
 
 - 💻 Passionate about **Full Stack Development**, **AI/ML**, and **Cloud**
 - 🤖 Building with **LLMs, RAG pipelines, and Generative AI**
@@ -98,7 +101,7 @@ ML regression model trained on **10,000+ records** with feature engineering and 
 
 <div align="center">
 
-![Shravani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shravani020&show_icons=true&theme=tokyonight&hide_border=true)
+![Shravani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shravani020&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shravani020&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
@@ -117,8 +120,9 @@ ML regression model trained on **10,000+ records** with feature engineering and 
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-...)](https://linkedin.com/in/shravanishinde2)
-[![Email](https://img.shields.io/badge/Email-...)](mailto:shindeshravani02012004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shravanishinde2)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shravani020)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shindeshravani02012004@gmail.com)
 
 ---
 
