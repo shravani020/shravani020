@@ -1,12 +1,10 @@
 <div align="center">
-
-# **Shravani Shinde**
-
+<h1><b> SHRAVANI SHINDE </b></h1>
+<h3>👩‍💻 Hi, I'm Shravani Shinde!</h3>
 </div>
-### 👩‍💻 Hi, I'm Shravani Shinde!
 
 **Computer Science Engineering Student @ MIT-WPU, Pune**  
-🎓 B.Tech CSE — Graduating 2026 | CGPA: 7.95
+🎓 B.Tech CSE — Graduating 2026
 
 - 💻 Passionate about **Full Stack Development**, **AI/ML**, and **Cloud**
 - 🤖 Building with **LLMs, RAG pipelines, and Generative AI**
